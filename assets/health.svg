@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="164" viewBox="0 0 490 164" role="img">
+<title>Clinical Assets · Hospital equipment tracking</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+@media (prefers-reduced-motion:no-preference){
+.float{animation:bob 1.8s steps(3) infinite alternate}
+.pulse{animation:pulse 1.3s ease-in-out infinite alternate;transform-origin:8px 9px}
+.blink{animation:blink 1.5s steps(1) infinite}}
+@keyframes bob{to{transform:translateY(-1.5px)}}
+@keyframes pulse{to{transform:scaleY(.68)}}
+@keyframes blink{55%{opacity:0}}
+</style>
+<rect width="490" height="164" rx="16" fill="#151127"/>
+<rect x="22" y="38" width="86" height="86" rx="16" fill="#c9a2ff" fill-opacity=".08"/>
+<g transform="translate(33 49) scale(4)" fill="#c9a2ff" shape-rendering="crispEdges"><path d="M5 1h6v3h3v1h1v9H1V5h1V4h3z"/><path fill="#211638" d="M6 2h4v2H6z M2 6h12v6H2z"/><path d="M7 6h2v2h2v2H9v2H7v-2H5V8h2z" class="pulse"/></g>
+<text x="131" y="54" fill="#faf7ff" font-size="29" font-weight="bold">Clinical Assets</text>
+<text x="132" y="88" fill="#ddd4ed" font-size="21">Hospital equipment tracking</text>
+<text x="132" y="123" fill="#c9a2ff" font-size="17" style="font-family:monospace">Node.js  /  SQLite</text>
+<path d="M444 46l17 -17m-15 0h15v15" stroke="#c9a2ff" stroke-width="3" fill="none"/>
+</svg>

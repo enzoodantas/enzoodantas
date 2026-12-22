@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="164" viewBox="0 0 490 164" role="img">
+<title>OpenSonicX · fork · Matribox II on Linux</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+@media (prefers-reduced-motion:no-preference){
+.float{animation:bob 1.8s steps(3) infinite alternate}
+.pulse{animation:pulse 1.3s ease-in-out infinite alternate;transform-origin:8px 9px}
+.blink{animation:blink 1.5s steps(1) infinite}}
+@keyframes bob{to{transform:translateY(-1.5px)}}
+@keyframes pulse{to{transform:scaleY(.68)}}
+@keyframes blink{55%{opacity:0}}
+</style>
+<rect width="490" height="164" rx="16" fill="#151127"/>
+<rect x="22" y="38" width="86" height="86" rx="16" fill="#94ffbd" fill-opacity=".08"/>
+<g transform="translate(33 49) scale(4)" fill="#94ffbd" shape-rendering="crispEdges"><path d="M1 7h1v3H1z M4 4h1v9H4z M7 1h2v14H7z M11 5h1v7h-1z M14 6h1v5h-1z" class="pulse"/></g>
+<text x="131" y="54" fill="#faf7ff" font-size="29" font-weight="bold">OpenSonicX · fork</text>
+<text x="132" y="88" fill="#ddd4ed" font-size="21">Matribox II on Linux</text>
+<text x="132" y="123" fill="#94ffbd" font-size="17" style="font-family:monospace">TypeScript  /  USB MIDI</text>
+<path d="M444 46l17 -17m-15 0h15v15" stroke="#94ffbd" stroke-width="3" fill="none"/>
+</svg>

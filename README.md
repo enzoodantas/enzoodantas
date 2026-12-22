@@ -1,23 +1,22 @@
-![Enzo Oliveira Dantas — Software developer working with web apps, audio and MIDI](./studio.svg)
+<img src="./assets/skyline.svg" width="100%" alt="Enzo Dantas · Full-stack developer" />
 
-I build web applications and tools for musicians. I play guitar, use Linux, and like testing software on the same gear I use to make music.
+I’m **Enzo Oliveira Dantas**, a developer and guitarist from Brazil. I build web apps, backend services and Linux tools. My projects range from tracking hospital equipment to helping couples plan a budget together.
 
-[![OpenSonicX — Matribox II Linux editor](./pedal.svg)](https://github.com/enzoodantas/OpenSonicX)
+I use AI to prototype ideas, write tests and automate repetitive work. For my MIDI projects, the final test involves plugging in my guitar.
 
-I wanted to browse my Sonicake Matribox II without interrupting the sound I was playing. In [my fork of OpenSonicX](https://github.com/enzoodantas/OpenSonicX), I added support for the QME-100 over USB MIDI. I tested it on my own pedal with firmware 1.2.1 and 1.3.0.
+<img src="./assets/activity.svg" width="100%" alt="My last 26 weeks on GitHub, with a lilac worm eating the green contribution squares" />
 
-The editor can read all 198 presets while the current tone stays active. It also lets me adjust effect parameters and verify saved changes by reading them back from the pedal.
+## Selected work
 
-[Read the upstream discussion](https://github.com/fgbona/OpenSonicX/issues/411) · [Explore the preset editor](https://github.com/enzoodantas/OpenSonicX/commit/5fe9d2c)
+<a href="https://github.com/enzoodantas/organiza.ai"><img width="49%" src="./assets/finance.svg" alt="Nosso Futuro · Shared finances and wedding planning for couples" /></a>
+<a href="https://github.com/enzoodantas/clinical_assets_api"><img width="49%" src="./assets/health.svg" alt="Clinical Assets · Medical equipment tracking by hospital department" /></a>
 
-## Beyond the pedalboard
+<a href="https://github.com/enzoodantas/first-go-api"><img width="49%" src="./assets/tasks.svg" alt="Tasks API · HTTP routes and JSON endpoints in Go" /></a>
+<a href="https://github.com/enzoodantas/OpenSonicX"><img width="49%" src="./assets/midi.svg" alt="OpenSonicX fork · Matribox II support on Linux, tested on my own hardware" /></a>
 
-| Project | What I worked on |
-| --- | --- |
-| [Nosso Futuro](https://github.com/enzoodantas/organiza.ai) | A shared finance app for couples that keeps planning estimates separate from actual payments. |
-| [Clinical Assets](https://github.com/enzoodantas/clinical_assets_api) | A web app and REST API for tracking medical equipment across hospital departments. |
-| [Salamander Grand Piano · Worship](https://github.com/enzoodantas/SalamanderGrandPiano-Worship) | Three reverb presets and REAPER templates for an open-source piano library. |
+## Tools I use
 
-I work with **TypeScript, Next.js, Node.js, Python and SQL** and explore backend development with **Go**. I also use AI tools to explore ideas and write code, then check the results with automated tests and hands-on sessions.
-
-Interested in Linux audio or MIDI? I’d love to hear which devices you’re getting to work on Linux.
+**Web** · TypeScript, React, Next.js, Node.js, Express<br />
+**Data** · SQL, SQLite, Supabase<br />
+**Systems & automation** · Go, Python, Linux, GitHub Actions<br />
+**Music** · USB MIDI, Web MIDI, REAPER and [piano presets for worship](https://github.com/enzoodantas/SalamanderGrandPiano-Worship)
